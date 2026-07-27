@@ -1,0 +1,13 @@
+### Create User
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "fullName": "Vyshnavi Aluri",
+  "email": "vyshnavi@gmail.com",
+  "role": "Developer"
+}
+
+###
+
+GET http://localhost:8080/users
